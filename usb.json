@@ -1,0 +1,394 @@
+[
+    {
+        "class": 48,
+        "hub_name": "USB#ROOT_HUB30#4&288f8cec&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+        "identifiers": {
+            "acpi_path": "\\_SB.PC00.TXHC",
+            "bdf": [
+                0,
+                13,
+                0
+            ],
+            "driver_key": "{36fc9e60-c465-11cf-8056-444553540000}\\0000",
+            "instance_id": "PCI\\VEN_8086&DEV_461E&SUBSYS_0B641028&REV_02\\3&11583659&0&68",
+            "location_paths": [
+                "PCIROOT(0)#PCI(0D00)",
+                "ACPI(_SB_)#ACPI(PC00)#ACPI(TXHC)"
+            ],
+            "pci_id": [
+                "8086",
+                "461e",
+                "b641",
+                "028"
+            ],
+            "pci_revision": 2
+        },
+        "name": "Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)",
+        "port_count": 2,
+        "ports": [
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 1,
+                "name": "Port 1",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 3,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 6
+                },
+                "devices": [],
+                "guessed": 9,
+                "index": 2,
+                "name": "Port 2",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": true,
+                "user_connectable": true
+            }
+        ]
+    },
+    {
+        "class": 48,
+        "hub_name": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+        "identifiers": {
+            "acpi_path": "\\_SB.PC00.XHCI",
+            "bdf": [
+                0,
+                20,
+                0
+            ],
+            "driver_key": "{36fc9e60-c465-11cf-8056-444553540000}\\0001",
+            "instance_id": "PCI\\VEN_8086&DEV_51ED&SUBSYS_0B641028&REV_01\\3&11583659&0&A0",
+            "location_paths": [
+                "PCIROOT(0)#PCI(1400)",
+                "ACPI(_SB_)#ACPI(PC00)#ACPI(XHCI)"
+            ],
+            "pci_id": [
+                "8086",
+                "51ed",
+                "b641",
+                "028"
+            ],
+            "pci_revision": 1
+        },
+        "name": "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)",
+        "port_count": 16,
+        "ports": [
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 13
+                },
+                "devices": [],
+                "guessed": 3,
+                "index": 1,
+                "name": "Port 1",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 2,
+                "name": "Port 2",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 15
+                },
+                "devices": [
+                    {
+                        "devices": [],
+                        "instance_id": "USB\\VID_0781&PID_5567\\4C530199930428114013",
+                        "name": "Cruzer Blade",
+                        "speed": 2
+                    }
+                ],
+                "guessed": 3,
+                "index": 3,
+                "name": "Port 3",
+                "status": "DeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 16
+                },
+                "devices": [
+                    {
+                        "devices": [],
+                        "instance_id": "USB\\VID_1EA7&PID_0067\\5&22E3AB68&0&4",
+                        "name": "2.4G Wireless",
+                        "speed": 1
+                    }
+                ],
+                "guessed": 3,
+                "index": 4,
+                "name": "Port 4",
+                "status": "DeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [
+                    {
+                        "devices": [],
+                        "instance_id": "USB\\VID_0C45&PID_6738\\5&22E3AB68&0&5",
+                        "name": "Integrated_Webcam_HD",
+                        "speed": 2
+                    }
+                ],
+                "guessed": 255,
+                "index": 5,
+                "name": "Port 5",
+                "status": "DeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&288f8cec&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 2
+                },
+                "devices": [],
+                "guessed": 9,
+                "index": 6,
+                "name": "Port 6",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": true,
+                "user_connectable": true
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 7,
+                "name": "Port 7",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 8,
+                "name": "Port 8",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 9,
+                "name": "Port 9",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [
+                    {
+                        "devices": [],
+                        "instance_id": "USB\\VID_8087&PID_0026\\5&22E3AB68&0&10",
+                        "name": "Intel(R) Wireless Bluetooth(R)",
+                        "speed": 1
+                    }
+                ],
+                "guessed": 255,
+                "index": 10,
+                "name": "Port 10",
+                "status": "DeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 11,
+                "name": "Port 11",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 2,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 12,
+                "name": "Port 12",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 3,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 1
+                },
+                "devices": [],
+                "guessed": 3,
+                "index": 13,
+                "name": "Port 13",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            },
+            {
+                "class": 3,
+                "comment": null,
+                "companion_info": {
+                    "hub": "",
+                    "multiple_companions": false,
+                    "port": 0
+                },
+                "devices": [],
+                "guessed": 255,
+                "index": 14,
+                "name": "Port 14",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": false
+            },
+            {
+                "class": 3,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 3
+                },
+                "devices": [],
+                "guessed": 3,
+                "index": 15,
+                "name": "Port 15",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            },
+            {
+                "class": 3,
+                "comment": null,
+                "companion_info": {
+                    "hub": "USB#ROOT_HUB30#4&e218ca4&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+                    "multiple_companions": false,
+                    "port": 4
+                },
+                "devices": [],
+                "guessed": 3,
+                "index": 16,
+                "name": "Port 16",
+                "status": "NoDeviceConnected",
+                "type": null,
+                "type_c": false,
+                "user_connectable": true
+            }
+        ]
+    }
+]
