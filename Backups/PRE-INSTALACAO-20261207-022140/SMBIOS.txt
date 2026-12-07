@@ -1,0 +1,16 @@
+SMBIOS gerado para MacBookPro16,2
+========================================
+SystemSerialNumber : C02DT0GZML7H
+MLB                 : C02050501CDP8PG8C
+SystemUUID          : B03E9E88-1623-40DE-82E2-2EB1E769EA6A
+ROM                 : 04BF1B2F9CEC  (MAC Ethernet Realtek 04-BF-1B-2F-9C-EC)
+
+--- Teste atual (config-seq-macpro.plist) ---
+Model               : MacPro7,1 (sem T2)
+SystemSerialNumber  : F5KDFTZ2P7QM
+MLB                 : F5K038300J9K3F71F
+SystemUUID          : B00E8A21-BB6D-4642-8DCE-D23E85A5E075
+ROM                 : 04BF1B2F9CEC
+
+Gerado com macserial 1.0.8 (OpenCorePkg). MLB com checksum validado.
+Aplicado nos tres config.plist em EFI/OC.
