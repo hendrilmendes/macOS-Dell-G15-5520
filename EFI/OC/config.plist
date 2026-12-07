@@ -1500,6 +1500,10 @@
 				<true/>
 				<key>Identifier</key>
 				<string>com.apple.iokit.IONDRVSupport</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
 				<key>Strategy</key>
 				<string>Exclude</string>
 			</dict>
@@ -1626,6 +1630,42 @@
 				<key>Replace</key>
 				<data>
 				uQAAAACQ
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string>_cpuid_set_info</string>
+				<key>Comment</key>
+				<string>CPUIDBrandAuto 25G342: skip 9 bytes, 12th Gen Intel(R) Core(TM) i5-12500H -&gt; Intel(R) Core(TM) i5-12500H</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SI21T////2YuDx+E
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>1024</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>25.6.0</string>
+				<key>MinKernel</key>
+				<string>25.6.0</string>
+				<key>Replace</key>
+				<data>
+				SI21WP///2YuDx+E
 				</data>
 				<key>ReplaceMask</key>
 				<data>
@@ -1810,7 +1850,7 @@
 				<key>revcpu</key>
 				<integer>1</integer>
 				<key>revcpuname</key>
-				<string>13th Gen Intel(R) Core(TM) i7-1360P</string>
+				<string>Intel(R) Core(TM) i7-1360P</string>
 				<key>revpatch</key>
 				<string>sbvmm,cpuname</string>
 				<key>rtc-blacklist</key>
